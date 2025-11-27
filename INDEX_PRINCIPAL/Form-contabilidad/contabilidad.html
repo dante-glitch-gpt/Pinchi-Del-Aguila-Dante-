@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Contabilidad</title>
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="styleC.css">
+</head>
+<body>
+  <!-- Contenedor principal -->
+  <div class="form-container">
+    <h2>Contabilidad</h2>
+    <!-- Formulario -->
+    <form action="#" method="post">
+      <!-- Nombre -->
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <!-- Correo -->
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Tipo de trámite -->
+      <label for="tipo">Tipo de trámite:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">-- Selecciona --</option>
+        <option value="orden">Orden de compra</option>
+        <option value="factura">Solicitud de factura</option>
+        <option value="informe">Informe de gastos</option>
+        <option value="solicitud">Solicitud de gastos</option>
+        <option value="reembolso">Reembolso</option>
+      </select>
+
+      <!-- Monto -->
+      <label for="monto">Monto (S/):</label>
+      <input type="number" id="monto" name="monto" step="0.01" placeholder="0.00" required>
+
+      <!-- Descripción -->
+      <label for="descripcion">Descripción:</label>
+      <textarea id="descripcion" name="descripcion" rows="4" placeholder="Detalles del gasto o solicitud..."></textarea>
+
+      <!-- Botón -->
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+      <!-- Botón flotante de regreso -->
+  <a href="../index.html" class="btn-regresar">⟵</a>
+
+  <style>
+      .btn-regresar {
+          position: fixed;
+          bottom: 25px;
+          left: 25px;
+          background: #ff2c2c;
+          color: white;
+          font-size: 28px;
+          width: 55px;
+          height: 55px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          text-decoration: none;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+          transition: 0.3s;
+          z-index: 9999;
+      }
+
+      .btn-regresar:hover {
+          background: #ff5757;
+          transform: scale(1.1);
+      }
+  </style>
+</body>
+</html>

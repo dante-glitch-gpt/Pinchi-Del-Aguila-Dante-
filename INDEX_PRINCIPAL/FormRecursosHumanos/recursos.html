@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Recursos Humanos</title>
+  <!-- Enlace al CSS externo -->
+  <link rel="stylesheet" href="styleRH.css">
+</head>
+<body>
+  <!-- Contenedor principal -->
+  <div class="form-container">
+    <h2>Recursos Humanos</h2>
+    <!-- Formulario -->
+    <form action="#" method="post">
+      <!-- Nombre del empleado -->
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <!-- Correo -->
+      <label for="email">Correo corporativo:</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Tipo de solicitud -->
+      <label for="tipo">Tipo de solicitud:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">-- Selecciona --</option>
+        <option value="vacaciones">Solicitud de vacaciones</option>
+        <option value="puesto">Cambio de puesto</option>
+        <option value="horario">Hoja de horarios</option>
+        <option value="revision">Revisión de empleado</option>
+      </select>
+
+      <!-- Fechas (si aplica vacaciones u horarios) -->
+      <label for="fecha">Fecha de inicio:</label>
+      <input type="date" id="fecha" name="fecha">
+
+      <label for="fecha_fin">Fecha de fin:</label>
+      <input type="date" id="fecha_fin" name="fecha_fin">
+
+      <!-- Descripción -->
+      <label for="descripcion">Detalles:</label>
+      <textarea id="descripcion" name="descripcion" rows="4" placeholder="Explica tu solicitud..."></textarea>
+
+      <!-- Botón -->
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </div>
+
+      <!-- Botón flotante de regreso -->
+  <a href="../index.html" class="btn-regresar">⟵</a>
+
+  <style>
+      .btn-regresar {
+          position: fixed;
+          bottom: 25px;
+          left: 25px;
+          background: #ff2c2c;
+          color: white;
+          font-size: 28px;
+          width: 55px;
+          height: 55px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          text-decoration: none;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+          transition: 0.3s;
+          z-index: 9999;
+      }
+
+      .btn-regresar:hover {
+          background: #ff5757;
+          transform: scale(1.1);
+      }
+  </style>
+</body>
+</html>

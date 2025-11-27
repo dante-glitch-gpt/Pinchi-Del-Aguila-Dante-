@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Servicio al Cliente</title>
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="styleS.css">
+</head>
+<body>
+  <!-- Contenedor del formulario -->
+  <div class="form-container">
+    <h2>Servicio al Cliente</h2>
+    <!-- Formulario -->
+    <form action="#" method="post">
+      <!-- Nombre -->
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <!-- Correo -->
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Tipo de solicitud -->
+      <label for="tipo">Tipo de solicitud:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">-- Selecciona --</option>
+        <option value="encuesta">Encuesta</option>
+        <option value="garantia">Solicitud de garantía</option>
+        <option value="servicio">Petición de servicio</option>
+        <option value="incidente">Informe de incidente</option>
+      </select>
+
+      <!-- Mensaje -->
+      <label for="mensaje">Detalles:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describe tu solicitud o comentario..."></textarea>
+
+      <!-- Botón -->
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+      <!-- Botón flotante de regreso -->
+  <a href="../index.html" class="btn-regresar">⟵</a>
+
+  <style>
+      .btn-regresar {
+          position: fixed;
+          bottom: 25px;
+          left: 25px;
+          background: #ff2c2c;
+          color: white;
+          font-size: 28px;
+          width: 55px;
+          height: 55px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          text-decoration: none;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+          transition: 0.3s;
+          z-index: 9999;
+      }
+
+      .btn-regresar:hover {
+          background: #ff5757;
+          transform: scale(1.1);
+      }
+  </style>
+</body>
+</html>

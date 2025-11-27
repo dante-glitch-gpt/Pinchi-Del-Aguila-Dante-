@@ -1,0 +1,63 @@
+/* Fondo de la página */
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;   /* gris claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Caja del formulario */
+.form-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 360px;
+}
+
+/* Títulos */
+h2 {
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+p {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #334155;
+}
+
+/* Inputs y textarea */
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Botón */
+button {
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px;
+  background: #3b82f6;   /* azul */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+button:hover {
+  background: #2563eb;   /* azul más oscuro */
+}

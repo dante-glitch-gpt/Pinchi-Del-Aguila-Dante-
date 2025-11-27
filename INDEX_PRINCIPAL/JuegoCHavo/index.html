@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación Multifuncional Completa</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Aplicación Multifuncional Completa</h1>
+        <nav>
+            <button id="tab-game" class="tab-button active">Juego El Chavo</button>
+            <button id="tab-chat" class="tab-button">Chat Simulado</button>
+            <button id="tab-editor" class="tab-button">Editor de Texto</button>
+            <button id="tab-voting" class="tab-button">Simulador de Votación</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección del Juego -->
+        <section id="game-section" class="tab-content active">
+            <h2>"El Chavo - JUEGO"</h2>
+            <div class="game-container">
+                <div class="scene">
+                    <div id="chavo" class="character">
+                        <img src="chavo.png" alt="El Chavo">
+                        <div class="speech-bubble" id="chavo-speech">¡Fue sin querer queriendo!</div>
+                    </div>
+                    <div id="quico" class="character">
+                        <img src="quico.png" alt="Quico">
+                        <div class="speech-bubble" id="quico-speech">¡Mi mamá me lo va a prohibir!</div>
+                    </div>
+                    <div id="don-ramon" class="character">
+                        <img src="donramon.png" alt="Don Ramón">
+                        <div class="speech-bubble" id="don-ramon-speech">¡Tengo mucha hambre!</div>
+                    </div>
+                </div>
+                
+                <div class="character-controls">
+                    <div class="control-group">
+                        <h3>Controlar al Chavo</h3>
+                        <div class="movement-buttons">
+                            <button class="move-btn" data-character="chavo" data-direction="up">↑</button>
+                            <div>
+                                <button class="move-btn" data-character="chavo" data-direction="left">←</button>
+                                <button class="move-btn" data-character="chavo" data-direction="down">↓</button>
+                                <button class="move-btn" data-character="chavo" data-direction="right">→</button>
+                            </div>
+                        </div>
+                        <button class="talk-btn" data-character="chavo">Hablar</button>
+                    </div>
+
+                    <div class="control-group">
+                        <h3>Controlar a Quico</h3>
+                        <div class="movement-buttons">
+                            <button class="move-btn" data-character="quico" data-direction="up">↑</button>
+                            <div>
+                                <button class="move-btn" data-character="quico" data-direction="left">←</button>
+                                <button class="move-btn" data-character="quico" data-direction="down">↓</button>
+                                <button class="move-btn" data-character="quico" data-direction="right">→</button>
+                            </div>
+                        </div>
+                        <button class="talk-btn" data-character="quico">Hablar</button>
+                    </div>
+
+                    <div class="control-group">
+                        <h3>Controlar a Don Ramón</h3>
+                        <div class="movement-buttons">
+                            <button class="move-btn" data-character="donRamon" data-direction="up">↑</button>
+                            <div>
+                                <button class="move-btn" data-character="donRamon" data-direction="left">←</button>
+                                <button class="move-btn" data-character="donRamon" data-direction="down">↓</button>
+                                <button class="move-btn" data-character="donRamon" data-direction="right">→</button>
+                            </div>
+                        </div>
+                        <button class="talk-btn" data-character="donRamon">Hablar</button>
+                    </div>
+                </div>
+
+                <div class="global-controls">
+                    <button id="interact">Interactuar Todos</button>
+                    <button id="reset-positions">Reiniciar Posiciones</button>
+                    <button id="random-move">Movimiento Aleatorio</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del Chat -->
+        <section id="chat-section" class="tab-content">
+            <h2>Chat Simulado</h2>
+            <div class="chat-container">
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message bot-message">
+                        <strong>Bot:</strong> ¡Hola! Soy un bot de chat. Puedes saludarme o preguntarme cómo estoy.
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+                    <button id="send-button">Enviar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del Editor -->
+        <section id="editor-section" class="tab-content">
+            <h2>Editor de Texto</h2>
+            <div class="editor-container">
+                <div class="editor-toolbar">
+                    <button id="save-btn">Guardar</button>
+                    <button id="clear-btn">Borrar</button>
+                    <button id="load-btn">Cargar</button>
+                </div>
+                <textarea id="editor" placeholder="Escribe tu texto aquí..."></textarea>
+                <div id="editor-status" class="status"></div>
+            </div>
+        </section>
+
+        <!-- Sección de Votación -->
+        <!-- Sección de Votación -->
+        <section id="voting-section" class="tab-content">
+            <h2>Simulador de Votación</h2>
+            <div class="voting-container">
+                <div class="poll-question">
+                    <h3>¿Cuál es tu lenguaje de programación favorito?</h3>
+                    <p><em>La encuesta es completamente anónima</em></p>
+                </div>
+                <div class="poll-options">
+                    <div class="option">
+                        <input type="radio" id="option1" name="poll" value="JavaScript">
+                        <label for="option1">JavaScript</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option2" name="poll" value="Python">
+                        <label for="option2">Python</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option3" name="poll" value="Java">
+                        <label for="option3">Java</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option4" name="poll" value="C#">
+                        <label for="option4">C#</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option5" name="poll" value="PHP">
+                        <label for="option5">PHP</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option6" name="poll" value="C++">
+                        <label for="option6">C++</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option7" name="poll" value="Ruby">
+                        <label for="option7">Ruby</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="option8" name="poll" value="Go">
+                        <label for="option8">Go</label>
+                    </div>
+                </div>
+                <button id="vote-btn">Votar</button>
+                <div class="results-container">
+                    <h3>Resultados:</h3>
+                    <div class="chart-container">
+                        <canvas id="results-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+      <!-- Botón flotante de regreso -->
+<a href="../index.html" class="btn-regresar">⟵</a>
+
+    <style>
+        .btn-regresar {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            background: #ff2c2c;
+            color: white;
+            font-size: 28px;
+            width: 55px;
+            height: 55px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            transition: 0.3s;
+            z-index: 9999;
+        }
+
+        .btn-regresar:hover {
+            background: #ff5757;
+            transform: scale(1.1);
+        }
+    </style>
+
+    <script src="game.js"></script>
+    <script src="chat.js"></script>
+    <script src="editor.js"></script>
+    <script src="voting.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Contacto</title>
+  <!-- Vinculamos el CSS externo -->
+  <link rel="stylesheet" href="styleC.css">
+</head>
+<body>
+  <!-- Contenedor principal -->
+  <div class="form-container">
+    <h2>Contacto</h2>
+    <!-- Formulario -->
+    <form action="#" method="post">
+      <!-- Campo de nombre -->
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <!-- Campo de correo -->
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Campo de teléfono -->
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono">
+
+      <!-- Campo de mensaje -->
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+      <!-- Botón para enviar -->
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+      <!-- Botón flotante de regreso -->
+  <a href="../index.html" class="btn-regresar">⟵</a>
+
+  <style>
+      .btn-regresar {
+          position: fixed;
+          bottom: 25px;
+          left: 25px;
+          background: #ff2c2c;
+          color: white;
+          font-size: 28px;
+          width: 55px;
+          height: 55px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          text-decoration: none;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+          transition: 0.3s;
+          z-index: 9999;
+      }
+
+      .btn-regresar:hover {
+          background: #ff5757;
+          transform: scale(1.1);
+      }
+  </style>
+</body>
+</html>

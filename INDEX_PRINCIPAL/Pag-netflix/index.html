@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">NETFLIX</div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Series TV</a></li>
+        <li><a href="#">Películas</a></li>
+        <li><a href="#">Añadido recientemente</a></li>
+        <li><a href="#">Mi lista</a></li>
+      </ul>
+    </nav>
+    <div class="perfil">
+      <a href="#">INFANTIL</a>
+      <a href="#">DVD</a>
+      <span class="icon">🔔</span>
+      <span class="icon">👤</span>
+    </div>
+  </header>
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <main class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h2 class="serie">Serie</h2>
+      <h1>DRAGON BALL SUPER: SUPER HERO</h1>
+      <p>Hace mucho tiempo, existía una organización malvada conocida como el Ejército del Listón Rojo dirigido por Red Rybon. Aunque aparentemente fueron derrotados por el pequeño Son Goku, su científico principal, el Dr. Gero</p>
+      <div class="buttons">
+        <button class="play">▶ Reproducir</button>
+        <button class="list">+ Mi lista</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- RECOMENDACIONES -->
+  <section class="recomendaciones">
+    <h3>Recomendaciones para ti</h3>
+    <div class="cards">
+      <div class="card"><img src="daima.jpg" alt="Élite"><p>Dragon Ball Daima</p></div>
+      <div class="card"><img src="dh.jpg" alt="El Irlandés"><p>Death Note</p></div>
+      <div class="card"><img src="bs.jpg" alt="Las chicas del cable"><p>Cyberpunk</p></div>
+      <div class="card"><img src="TheWitcher.jpg" alt="The Witcher"><p>The Witcher</p></div>
+      <div class="card"><img src="fll.jpg" alt="Klaus"><p>Fallout</p></div>
+    </div>
+  </section>
+
+  <!-- Botón flotante de regreso -->
+<a href="../index.html" class="btn-regresar">⟵</a>
+
+<style>
+    .btn-regresar {
+        position: fixed;
+        bottom: 25px;
+        left: 25px;
+        background: #ff2c2c;
+        color: white;
+        font-size: 28px;
+        width: 55px;
+        height: 55px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        text-decoration: none;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        transition: 0.3s;
+        z-index: 9999;
+    }
+
+    .btn-regresar:hover {
+        background: #ff5757;
+        transform: scale(1.1);
+    }
+</style>
+
+</body>
+</html>

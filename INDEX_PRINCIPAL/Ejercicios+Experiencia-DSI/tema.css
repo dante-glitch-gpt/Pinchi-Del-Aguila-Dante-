@@ -1,0 +1,138 @@
+/* ============================================
+   EJERCICIO 1 - Sección 3: Estilos externos
+   Para la sección de agradecimiento
+   ============================================ */
+.DJPDA_seccion3 {
+    background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+    border: 3px solid #7b1fa2;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 30px 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #4a148c; /* Conflicto de color: este tiene menor prioridad */
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.DJPDA_seccion3 h2 {
+    color: #7b1fa2;
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.DJPDA_seccion3 p {
+    font-size: 1.2em;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.DJPDA_gracias {
+    background-color: #e1bee7;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px dashed #7b1fa2;
+    margin-top: 20px;
+}
+
+.DJPDA_gracias p {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #4a148c;
+    margin: 0;
+}
+
+/* ============================================
+   EJERCICIO 2 - Layout general del formulario
+   ============================================ */
+.DJPDA_formulario {
+    background-color: #f5f5f5;
+    padding: 25px;
+    border-radius: 8px;
+    margin: 25px 0;
+    border: 1px solid #ddd;
+}
+
+.DJPDA_formulario h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ============================================
+   EJERCICIO 2 - Clase error dinámica
+   Usando !important para el desafío extra
+   ============================================ */
+.DJPDA_error {
+    border: 2px solid #f44336 !important;
+    background-color: #ffebee !important;
+}
+
+/* ============================================
+   EJERCICIO 3 - Estilos del tema claro
+   ============================================ */
+.DJPDA_tema {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border: 1px solid #e0e0e0;
+}
+
+.DJPDA_tema h2 {
+    color: #2196F3;
+}
+
+/* ============================================
+   EJERCICIO 4 - Header con estilos externos
+   ============================================ */
+.DJPDA_header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px 30px;
+    text-align: center;
+    margin-bottom: 40px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.DJPDA_header h1 {
+    margin: 0;
+    font-size: 2.8em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.DJPDA_header p {
+    margin: 15px 0 0 0;
+    font-size: 1.3em;
+    opacity: 0.9;
+}
+
+/* Estilos generales del cuerpo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    line-height: 1.6;
+}
+
+h2 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Estilos para mejorar la visualización en móviles */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .DJPDA_header h1 {
+        font-size: 2em;
+    }
+    
+    .DJPDA_main {
+        padding: 20px;
+    }
+}

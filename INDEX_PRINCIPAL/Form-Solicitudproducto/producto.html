@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Producto</title>
+  <!-- Enlace al archivo CSS -->
+  <link rel="stylesheet" href="styleP.css">
+</head>
+<body>
+  <!-- Caja principal -->
+  <div class="form-container">
+    <h2>Gestión de Producto</h2>
+    <!-- Formulario -->
+    <form action="#" method="post">
+      <!-- Nombre del cliente -->
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <!-- Correo -->
+      <label for="email">Correo de contacto:</label>
+      <input type="email" id="email" name="email" required>
+
+      <!-- Tipo de solicitud -->
+      <label for="tipo">Tipo de solicitud:</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">-- Selecciona --</option>
+        <option value="defecto">Defecto en el producto</option>
+        <option value="cambio">Orden de cambio</option>
+        <option value="mejora">Solicitud de mejora</option>
+      </select>
+
+      <!-- Nombre del producto -->
+      <label for="producto">Nombre del producto:</label>
+      <input type="text" id="producto" name="producto" required>
+
+      <!-- Detalles -->
+      <label for="descripcion">Detalles de la solicitud:</label>
+      <textarea id="descripcion" name="descripcion" rows="4" placeholder="Explica tu solicitud..."></textarea>
+
+      <!-- Botón -->
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+      <!-- Botón flotante de regreso -->
+  <a href="../index.html" class="btn-regresar">⟵</a>
+
+  <style>
+      .btn-regresar {
+          position: fixed;
+          bottom: 25px;
+          left: 25px;
+          background: #ff2c2c;
+          color: white;
+          font-size: 28px;
+          width: 55px;
+          height: 55px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          text-decoration: none;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+          transition: 0.3s;
+          z-index: 9999;
+      }
+
+      .btn-regresar:hover {
+          background: #ff5757;
+          transform: scale(1.1);
+      }
+  </style>
+</body>
+</html>
